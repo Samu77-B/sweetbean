@@ -1,20 +1,51 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Sweet Bean — Coming Soon</title>
+    <title>Sweet Bean | Greek Coffee & Bakery in Southgate, North London</title>
     <meta
       name="description"
-      content="Sweet Bean is brewing something special. We’re opening soon."
+      content="Independent Greek coffee shop & bakery in Southgate, N14 — near Southgate tube. Specialty coffee, Greek cakes, pastries & savory food at 4 Ashfield Parade."
     />
+    <meta
+      name="keywords"
+      content="Sweet Bean, Greek coffee, bakery, Southgate, N14, North London, Greek cakes, pastries, freddo espresso, Ashfield Parade"
+    />
+    <link rel="canonical" href="https://sweetbean.co.uk/" />
 
-    <meta property="og:title" content="Sweet Bean — Coming Soon" />
+    <meta name="geo.region" content="GB-LND" />
+    <meta name="geo.placename" content="Southgate, North London" />
+    <meta name="geo.position" content="51.63157;-0.12823" />
+    <meta name="ICBM" content="51.63157, -0.12823" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:site_name" content="Sweet Bean" />
+    <meta property="og:url" content="https://sweetbean.co.uk/" />
+    <meta
+      property="og:title"
+      content="Sweet Bean | Greek Coffee & Bakery in Southgate, North London"
+    />
     <meta
       property="og:description"
-      content="Sweet Bean is brewing something special. We’re opening soon."
+      content="Independent Greek coffee shop & bakery in Southgate, N14 — near Southgate tube. Specialty coffee, Greek cakes, pastries & savory food."
     />
+    <meta property="og:image" content="https://sweetbean.co.uk/sweetbeaan-image.jpg" />
+    <meta property="og:image:alt" content="Fresh roasted coffee beans" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Sweet Bean | Greek Coffee & Bakery in Southgate, North London"
+    />
+    <meta
+      name="twitter:description"
+      content="Independent Greek coffee shop & bakery in Southgate, N14 — near Southgate tube. Specialty coffee, Greek cakes, pastries & savory food."
+    />
+    <meta name="twitter:image" content="https://sweetbean.co.uk/sweetbeaan-image.jpg" />
+
     <meta name="theme-color" content="#0f1a13" />
 
     <link
@@ -30,6 +61,45 @@
       media="(prefers-color-scheme: dark)"
     />
     <link rel="icon" href="sweetFavBlk.png" type="image/png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["CafeOrCoffeeShop", "Bakery"],
+        "name": "Sweet Bean",
+        "url": "https://sweetbean.co.uk/",
+        "image": [
+          "https://sweetbean.co.uk/sweetbean02-wht.png",
+          "https://sweetbean.co.uk/sweetbeaan-image.jpg"
+        ],
+        "description": "Sweet Bean is an independent Greek coffee shop and bakery in Southgate, North London, located just moments from Southgate tube station on the Piccadilly line. We bring authentic Greek hospitality to N14, serving freshly brewed specialty coffee—including traditional Greek coffee and freddo espresso—alongside homemade Greek cakes, flaky pastries, and freshly prepared savory food. Whether you are grabbing a morning coffee and pastry before your commute, indulging in traditional sweets, or sitting down for a Mediterranean savory lunch, everything is made with quality ingredients and care. Visit Sweet Bean in Southgate for authentic Greek treats and great coffee.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "4 Ashfield Parade",
+          "addressLocality": "Southgate",
+          "addressRegion": "London",
+          "postalCode": "N14 5EJ",
+          "addressCountry": "GB"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 51.63157,
+          "longitude": -0.12823
+        },
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Southgate, North London"
+          },
+          {
+            "@type": "Place",
+            "name": "N14"
+          }
+        ],
+        "servesCuisine": ["Greek", "Coffee", "Bakery", "Mediterranean"],
+        "priceRange": "££"
+      }
+    </script>
 
     <style>
       * {
@@ -96,6 +166,18 @@
         text-transform: lowercase;
         text-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
       }
+
+      .location {
+        margin: -12px 0 0;
+        max-width: 36rem;
+        color: rgba(255, 255, 255, 0.78);
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(13px, 2vw, 16px);
+        font-weight: 400;
+        letter-spacing: 0.08em;
+        line-height: 1.5;
+        text-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+      }
     </style>
   </head>
   <body>
@@ -104,8 +186,15 @@
 
     <main class="center" role="main" aria-label="Sweet Bean holding page">
       <div class="brand">
-        <img class="logo" src="./sweetbean02-wht.png" alt="Sweet Bean logo" />
+        <img
+          class="logo"
+          src="./sweetbean02-wht.png"
+          alt="Sweet Bean — Greek coffee and bakery in Southgate, North London"
+        />
         <p class="tagline">Something special coming soon</p>
+        <p class="location">
+          Greek coffee &amp; bakery · Southgate, N14 · Near the tube · 4 Ashfield Parade
+        </p>
       </div>
     </main>
   </body>
