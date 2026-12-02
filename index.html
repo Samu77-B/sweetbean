@@ -97,7 +97,21 @@
           }
         ],
         "servesCuisine": ["Greek", "Coffee", "Bakery", "Mediterranean"],
-        "priceRange": "££"
+        "priceRange": "££",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "05:00",
+          "closes": "19:00"
+        }
       }
     </script>
 
@@ -108,7 +122,7 @@
 
       html,
       body {
-        height: 100%;
+        min-height: 100%;
       }
 
       body {
@@ -135,34 +149,35 @@
       .center {
         position: relative;
         min-height: 100vh;
-        display: grid;
-        place-items: center;
-        padding: 24px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 40px 24px 56px;
       }
 
       .brand {
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 36px;
+        gap: 24px;
         text-align: center;
       }
 
       .logo {
-        width: min(560px, 80vw);
+        width: min(480px, 78vw);
         height: auto;
         filter: drop-shadow(0 18px 40px rgba(0, 0, 0, 0.55));
         user-select: none;
         -webkit-user-drag: none;
       }
 
-      .tagline {
+      .hours {
         margin: 0;
         color: rgba(255, 255, 255, 0.92);
         font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(22px, 4vw, 36px);
+        font-size: clamp(18px, 3.2vw, 28px);
         font-weight: 400;
-        letter-spacing: 0.18em;
+        letter-spacing: 0.14em;
         text-transform: lowercase;
         text-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
       }
@@ -178,23 +193,60 @@
         line-height: 1.5;
         text-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
       }
+
+      .map {
+        width: min(560px, 80vw);
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        border-radius: 12px;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      }
+
+      .map iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      @media (max-width: 520px) {
+        .hours {
+          letter-spacing: 0.06em;
+        }
+
+        .map {
+          width: min(560px, 92vw);
+        }
+      }
     </style>
   </head>
   <body>
     <div class="bg" aria-hidden="true"></div>
     <div class="overlay" aria-hidden="true"></div>
 
-    <main class="center" role="main" aria-label="Sweet Bean holding page">
+    <main class="center" role="main" aria-label="Sweet Bean">
       <div class="brand">
         <img
           class="logo"
           src="./sweetbean02-wht.png"
           alt="Sweet Bean — Greek coffee and bakery in Southgate, North London"
         />
-        <p class="tagline">Something special coming soon</p>
+        <p class="hours">Open 5am–7pm · 7 days a week</p>
         <p class="location">
           Greek coffee &amp; bakery · Southgate, N14 · Near the tube · 4 Ashfield Parade
         </p>
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19812.72711906091!2d-0.10613154999999999!3d51.63070295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876198b50919dfd%3A0x7f955528e3c4b3fc!2sSweet%20Bean!5e0!3m2!1sen!2suk!4v1796236332664!5m2!1sen!2suk"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            title="Map of Sweet Bean, 4 Ashfield Parade, Southgate"
+          ></iframe>
+        </div>
       </div>
     </main>
   </body>
