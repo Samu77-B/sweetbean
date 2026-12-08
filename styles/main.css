@@ -16,7 +16,7 @@
   --radius-image: 14px;
   --radius-pill: 999px;
   --shadow-soft: 0 20px 50px rgba(22, 24, 20, 0.1);
-  --nav-h: 5.5rem;
+  --nav-h: 7.75rem;
   --nav-pad-top: max(0.75rem, env(safe-area-inset-top));
   --nav-offset: calc(var(--nav-h) + var(--nav-pad-top));
 }
@@ -120,6 +120,7 @@ a:hover {
   height: var(--nav-h);
   display: flex;
   align-items: center;
+  padding-bottom: 0.85rem;
   justify-content: space-between;
   gap: 0.5rem 1rem;
   min-width: 0;
@@ -332,7 +333,7 @@ body.site-nav-open {
 
 @media (max-width: 520px) {
   :root {
-    --nav-h: 4.5rem;
+    --nav-h: 5.75rem;
   }
 
   .site-nav__logo {
