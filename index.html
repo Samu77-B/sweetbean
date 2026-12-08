@@ -2,16 +2,19 @@
 <html lang="en-GB">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
 
-    <title>Sweet Bean | Greek Coffee & Bakery in Southgate, North London</title>
+    <title>Sweet Bean | Greek Coffee &amp; Bakery in Southgate, North London</title>
     <meta
       name="description"
-      content="Independent Greek coffee shop & bakery in Southgate, N14 — near Southgate tube. Specialty coffee, Greek cakes, pastries & savory food at 4 Ashfield Parade."
+      content="Sweet Bean is an independent Greek coffee shop and bakery at 4 Ashfield Parade, Southgate, N14 — a short walk from the tube. Illy coffee, Greek coffee, freddo, teas, pastries and sandwiches. Open 5am–7pm, seven days a week."
     />
     <meta
       name="keywords"
-      content="Sweet Bean, Greek coffee, bakery, Southgate, N14, North London, Greek cakes, pastries, freddo espresso, Ashfield Parade"
+      content="Sweet Bean, Greek coffee, bakery, Southgate, N14, North London, freddo espresso, pastries, Ashfield Parade"
     />
     <link rel="canonical" href="https://sweetbean.co.uk/" />
 
@@ -26,27 +29,27 @@
     <meta property="og:url" content="https://sweetbean.co.uk/" />
     <meta
       property="og:title"
-      content="Sweet Bean | Greek Coffee & Bakery in Southgate, North London"
+      content="Sweet Bean | Greek Coffee &amp; Bakery in Southgate, North London"
     />
     <meta
       property="og:description"
-      content="Independent Greek coffee shop & bakery in Southgate, N14 — near Southgate tube. Specialty coffee, Greek cakes, pastries & savory food."
+      content="Greek coffee, fresh pastry and a bakery counter in Southgate. Open 5am–7pm, seven days, near Southgate tube."
     />
-    <meta property="og:image" content="https://sweetbean.co.uk/sweetbeaan-image.jpg" />
-    <meta property="og:image:alt" content="Fresh roasted coffee beans" />
+    <meta property="og:image" content="https://sweetbean.co.uk/assets/exterior.jpg" />
+    <meta property="og:image:alt" content="Sweet Bean coffee and bakery on Ashfield Parade, Southgate" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Sweet Bean | Greek Coffee & Bakery in Southgate, North London"
+      content="Sweet Bean | Greek Coffee &amp; Bakery in Southgate, North London"
     />
     <meta
       name="twitter:description"
-      content="Independent Greek coffee shop & bakery in Southgate, N14 — near Southgate tube. Specialty coffee, Greek cakes, pastries & savory food."
+      content="Greek coffee, fresh pastry and a bakery counter in Southgate. Open 5am–7pm, seven days, near Southgate tube."
     />
-    <meta name="twitter:image" content="https://sweetbean.co.uk/sweetbeaan-image.jpg" />
+    <meta name="twitter:image" content="https://sweetbean.co.uk/assets/exterior.jpg" />
 
-    <meta name="theme-color" content="#0f1a13" />
+    <meta name="theme-color" content="#161814" />
 
     <link
       rel="icon"
@@ -61,6 +64,16 @@
       media="(prefers-color-scheme: dark)"
     />
     <link rel="icon" href="sweetFavBlk.png" type="image/png" />
+    <link rel="apple-touch-icon" href="sweetFavBlk.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="assets/exterior.jpg" />
+    <link rel="stylesheet" href="styles/main.css" />
 
     <script type="application/ld+json">
       {
@@ -69,10 +82,11 @@
         "name": "Sweet Bean",
         "url": "https://sweetbean.co.uk/",
         "image": [
-          "https://sweetbean.co.uk/sweetbean02-wht.png",
-          "https://sweetbean.co.uk/sweetbeaan-image.jpg"
+          "https://sweetbean.co.uk/assets/exterior.jpg",
+          "https://sweetbean.co.uk/assets/interior.jpg",
+          "https://sweetbean.co.uk/sweetbean02-wht.png"
         ],
-        "description": "Sweet Bean is an independent Greek coffee shop and bakery in Southgate, North London, located just moments from Southgate tube station on the Piccadilly line. We bring authentic Greek hospitality to N14, serving freshly brewed specialty coffee—including traditional Greek coffee and freddo espresso—alongside homemade Greek cakes, flaky pastries, and freshly prepared savory food. Whether you are grabbing a morning coffee and pastry before your commute, indulging in traditional sweets, or sitting down for a Mediterranean savory lunch, everything is made with quality ingredients and care. Visit Sweet Bean in Southgate for authentic Greek treats and great coffee.",
+        "description": "Sweet Bean is an independent Greek coffee shop and bakery in Southgate, North London, a short walk from Southgate tube station. Open 5am to 7pm every day, serving Illy coffee, Greek coffee, freddo, teas, pastries, sandwiches and cakes.",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "4 Ashfield Parade",
@@ -86,18 +100,10 @@
           "latitude": 51.63157,
           "longitude": -0.12823
         },
-        "areaServed": [
-          {
-            "@type": "Place",
-            "name": "Southgate, North London"
-          },
-          {
-            "@type": "Place",
-            "name": "N14"
-          }
-        ],
+        "areaServed": ["Southgate", "N14", "North London"],
         "servesCuisine": ["Greek", "Coffee", "Bakery", "Mediterranean"],
         "priceRange": "££",
+        "telephone": "+442038236313",
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": [
@@ -111,143 +117,454 @@
           ],
           "opens": "05:00",
           "closes": "19:00"
-        }
+        },
+        "hasMenu": "https://sweetbean.co.uk/#menu",
+        "sameAs": ["https://sweetlifepatisserie.co.uk/"]
       }
     </script>
-
-    <style>
-      * {
-        box-sizing: border-box;
-      }
-
-      html,
-      body {
-        min-height: 100%;
-      }
-
-      body {
-        margin: 0;
-        background: #000;
-      }
-
-      .bg {
-        position: fixed;
-        inset: 0;
-        background-image: url("./sweetbeaan-image.jpg");
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        transform: scale(1.02);
-      }
-
-      .overlay {
-        position: fixed;
-        inset: 0;
-        background: radial-gradient(900px 700px at 50% 40%, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.62));
-      }
-
-      .center {
-        position: relative;
-        min-height: 100vh;
-        display: flex;
-        justify-content: center;
-        align-items: flex-start;
-        padding: 40px 24px 56px;
-      }
-
-      .brand {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 24px;
-        text-align: center;
-      }
-
-      .logo {
-        width: min(480px, 78vw);
-        height: auto;
-        filter: drop-shadow(0 18px 40px rgba(0, 0, 0, 0.55));
-        user-select: none;
-        -webkit-user-drag: none;
-      }
-
-      .hours {
-        margin: 0;
-        color: rgba(255, 255, 255, 0.92);
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(18px, 3.2vw, 28px);
-        font-weight: 400;
-        letter-spacing: 0.14em;
-        text-transform: lowercase;
-        text-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
-      }
-
-      .location {
-        margin: -12px 0 0;
-        max-width: 36rem;
-        color: rgba(255, 255, 255, 0.78);
-        font-family: Georgia, "Times New Roman", serif;
-        font-size: clamp(13px, 2vw, 16px);
-        font-weight: 400;
-        letter-spacing: 0.08em;
-        line-height: 1.5;
-        text-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
-      }
-
-      .map {
-        width: min(560px, 80vw);
-        aspect-ratio: 4 / 3;
-        overflow: hidden;
-        border-radius: 12px;
-        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
-      }
-
-      .map iframe {
-        display: block;
-        width: 100%;
-        height: 100%;
-        border: 0;
-      }
-
-      @media (max-width: 520px) {
-        .hours {
-          letter-spacing: 0.06em;
-        }
-
-        .map {
-          width: min(560px, 92vw);
-        }
-      }
-    </style>
   </head>
   <body>
-    <div class="bg" aria-hidden="true"></div>
-    <div class="overlay" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <main class="center" role="main" aria-label="Sweet Bean">
-      <div class="brand">
-        <img
-          class="logo"
-          src="./sweetbean02-wht.png"
-          alt="Sweet Bean — Greek coffee and bakery in Southgate, North London"
-        />
-        <p class="hours">Open 5am–7pm · 7 days a week</p>
-        <p class="location">
-          Greek coffee &amp; bakery · Southgate, N14 · Near the tube · 4 Ashfield Parade
-        </p>
-        <div class="map">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19812.72711906091!2d-0.10613154999999999!3d51.63070295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876198b50919dfd%3A0x7f955528e3c4b3fc!2sSweet%20Bean!5e0!3m2!1sen!2suk!4v1796236332664!5m2!1sen!2suk"
-            width="600"
-            height="450"
-            style="border: 0"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            title="Map of Sweet Bean, 4 Ashfield Parade, Southgate"
-          ></iframe>
+    <header class="site-header">
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <div class="site-nav__inner">
+          <a class="site-nav__brand" href="#top" id="top">
+            <img
+              class="site-nav__logo"
+              src="sweetbean02-wht.png"
+              width="138"
+              height="74"
+              alt="Sweet Bean Coffee &amp; Bakery"
+            />
+          </a>
+          <button
+            type="button"
+            class="site-nav__toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+            aria-label="Open menu"
+          >
+            <span class="site-nav__toggle-bars" aria-hidden="true">
+              <span class="site-nav__toggle-bar"></span>
+              <span class="site-nav__toggle-bar"></span>
+              <span class="site-nav__toggle-bar"></span>
+            </span>
+          </button>
+          <ul class="site-nav__links" id="primary-navigation">
+            <li><a href="#intro">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#welcome">Visit</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#visit">Find us</a></li>
+            <li class="site-nav__cta-wrap">
+              <a class="site-nav__cta" href="tel:+442038236313">020 3823 6313</a>
+            </li>
+          </ul>
+        </div>
+        <div class="site-nav__backdrop" id="nav-backdrop" hidden aria-hidden="true"></div>
+      </nav>
+
+      <div class="hero" role="banner">
+        <div class="hero__photo" aria-hidden="true"></div>
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__overlay" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <div class="hero__titles">
+            <p class="hero__brand">Sweet Bean · Southgate</p>
+            <h1 class="hero__display">Your neighbourhood coffee house</h1>
+            <p class="hero__lead">
+              Greek coffee, fresh pastry, and a bakery counter — open from 5am, a short
+              walk from Southgate tube.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--light" href="#visit">Plan your visit</a>
+              <a class="btn btn--ghost" href="#menu">Drinks &amp; more</a>
+            </div>
+          </div>
         </div>
       </div>
+    </header>
+
+    <main id="main">
+      <section class="band band--white" id="intro" aria-labelledby="intro-a">
+        <div class="band__container">
+          <div class="split-head">
+            <h2 class="split-head__item" id="intro-a">Illy coffee &amp; Greek favourites</h2>
+            <h2 class="split-head__item">Seven days a week</h2>
+          </div>
+          <p class="band__lede">
+            Passing through Southgate? Step in off Ashfield Parade. We pour Illy —
+            espresso, freddo, and Greek coffee — and keep the counter full of pastries,
+            sandwiches, and cake. The door is open from 5am until 7pm, every day of the
+            week.
+          </p>
+        </div>
+      </section>
+
+      <section class="band band--tan" id="welcome">
+        <div class="band__container">
+          <div class="split-head">
+            <h2 class="split-head__item">Open before the trains</h2>
+            <h2 class="split-head__item">Every day of the week</h2>
+          </div>
+          <p class="band__prose">
+            Catching the first Piccadilly line service, or wandering in after work —
+            there is a proper coffee and something from the bakery either way. Stay for
+            a freddo and a filled croissant, or sit down with a babyccino and a slice of
+            cake. Southgate station is a short walk away when you are ready to go. We
+            would love to see you.
+          </p>
+        </div>
+      </section>
+
+      <section class="band band--white" id="about" aria-labelledby="offer-title">
+        <div class="band__container band__container--split">
+          <div>
+            <p class="eyebrow" id="offer-title">On the counter</p>
+            <h2 class="section-heading">Enjoy our favourites</h2>
+            <p class="band__muted">
+              Filled croissants, sandwiches, muffins, and the cakes and cookies of the
+              day — baked and stacked for the morning rush and the slow afternoon.
+            </p>
+          </div>
+          <div class="taste__images">
+            <figure class="taste__figure">
+              <img
+                src="assets/croissant.jpg"
+                alt="Filled croissant with cheese, tomato, cucumber and lettuce"
+                width="1290"
+                height="968"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="taste__figure">
+              <img
+                src="assets/pastries.jpg"
+                alt="Croissants, cookies, mince pies, muffins and cupcakes on the counter"
+                width="1200"
+                height="1600"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--cream" aria-labelledby="cards-title">
+        <div class="band__container">
+          <h2 class="visually-hidden" id="cards-title">What we serve</h2>
+          <div class="card-row">
+            <article class="info-card">
+              <h3 class="info-card__title">Coffee &amp; drinks</h3>
+              <p class="info-card__kicker">The best of our bar</p>
+              <p class="info-card__text">
+                Espresso, freddo, Greek coffee, matcha, a full tea collection, Belgian
+                chocolate, and fresh juices — made to order at the bar.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3 class="info-card__title">Food &amp; pastry</h3>
+              <p class="info-card__kicker">Sweet &amp; savoury</p>
+              <p class="info-card__text">
+                Croissants, mini sandwiches, muffins, cookies, and cakes. The counter
+                changes through the day, so ask us what has just come out.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--white menu" id="menu" aria-labelledby="menu-heading">
+        <div class="band__container menu__container">
+          <h2 id="menu-heading" class="section-heading menu__title">Drinks &amp; more</h2>
+          <p class="menu__intro">
+            Coffee, tea, juices, and a few extras. Sandwiches, pastries, and cakes are
+            on the counter.
+          </p>
+          <div class="menu__grid">
+            <section class="menu-category menu-category--wide" aria-labelledby="menu-hot">
+              <h3 id="menu-hot" class="menu-category__title">Hot</h3>
+              <ul class="menu-list menu-list--split">
+                <li><span class="menu-item__name">Single espresso</span></li>
+                <li><span class="menu-item__name">Double espresso</span></li>
+                <li><span class="menu-item__name">Single macchiato</span></li>
+                <li><span class="menu-item__name">Double macchiato</span></li>
+                <li><span class="menu-item__name">Cappuccino</span></li>
+                <li><span class="menu-item__name">Latte</span></li>
+                <li><span class="menu-item__name">Flat white</span></li>
+                <li><span class="menu-item__name">Americano</span></li>
+                <li><span class="menu-item__name">Nescafé</span></li>
+                <li><span class="menu-item__name">Greek coffee</span></li>
+                <li><span class="menu-item__name">Matcha</span></li>
+                <li><span class="menu-item__name">Chocolate</span></li>
+                <li><span class="menu-item__name">Mocha</span></li>
+                <li><span class="menu-item__name">Chai latte</span></li>
+                <li><span class="menu-item__name">Babyccino</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-category" aria-labelledby="menu-cold">
+              <h3 id="menu-cold" class="menu-category__title">Cold</h3>
+              <ul class="menu-list">
+                <li><span class="menu-item__name">Freddo espresso</span></li>
+                <li><span class="menu-item__name">Freddo cappuccino</span></li>
+                <li><span class="menu-item__name">Frappe</span></li>
+                <li><span class="menu-item__name">Ice latte</span></li>
+                <li><span class="menu-item__name">Ice americano</span></li>
+                <li><span class="menu-item__name">Ice matcha</span></li>
+                <li><span class="menu-item__name">Ice chocolate</span></li>
+                <li><span class="menu-item__name">Ice mocha</span></li>
+                <li><span class="menu-item__name">Ice chai latte</span></li>
+                <li><span class="menu-item__name">Ice babyccino</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-category" aria-labelledby="menu-tea">
+              <h3 id="menu-tea" class="menu-category__title">Tea collection</h3>
+              <ul class="menu-list">
+                <li>
+                  <span class="menu-item__name">Earl Grey Kerala</span>
+                </li>
+                <li>
+                  <span class="menu-item__name">The Darjeeling <small>Black tea</small></span>
+                </li>
+                <li>
+                  <span class="menu-item__name">Sencha Fukuyu <small>Green tea</small></span>
+                </li>
+                <li>
+                  <span class="menu-item__name">Bali <small>Fruity floral green tea</small></span>
+                </li>
+                <li>
+                  <span class="menu-item__name">Rooibos Citrus <small>Citrus fruits</small></span>
+                </li>
+                <li>
+                  <span class="menu-item__name">Infusion Fidji <small>Lemon, ginger &amp; lemongrass</small></span>
+                </li>
+                <li>
+                  <span class="menu-item__name">Rooibos Cederberg</span>
+                </li>
+                <li>
+                  <span class="menu-item__name">Menthe Poivrée <small>Herbal mint</small></span>
+                </li>
+                <li>
+                  <span class="menu-item__name">Carcadet Nuit d’Été <small>Red berries</small></span>
+                </li>
+                <li>
+                  <span class="menu-item__name">Camomile</span>
+                </li>
+              </ul>
+            </section>
+
+            <section class="menu-category" aria-labelledby="menu-premium">
+              <h3 id="menu-premium" class="menu-category__title">Premium &amp; juices</h3>
+              <ul class="menu-list">
+                <li><span class="menu-item__name">Hot Belgian chocolate</span></li>
+                <li><span class="menu-item__name">Frappé Illy Crema</span></li>
+                <li><span class="menu-item__name">Fresh orange</span></li>
+                <li><span class="menu-item__name">Fresh lemonade</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-category" aria-labelledby="menu-extras">
+              <h3 id="menu-extras" class="menu-category__title">Extras</h3>
+              <ul class="menu-list">
+                <li><span class="menu-item__name">Syrup</span></li>
+                <li><span class="menu-item__name">Shot</span></li>
+                <li><span class="menu-item__name">Alt milk</span></li>
+                <li><span class="menu-item__name">Cream</span></li>
+              </ul>
+            </section>
+
+            <section class="menu-category menu-category--span2" aria-labelledby="menu-counter">
+              <h3 id="menu-counter" class="menu-category__title">From the counter</h3>
+              <ul class="menu-list">
+                <li><span class="menu-item__name">Mini sandwiches</span></li>
+              </ul>
+              <p class="menu-category__note">
+                Filled croissants, wraps, muffins, cookies, and cakes. Seasonal bakes —
+                including festive cupcakes — change through the month, so ask what is
+                on today.
+              </p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--dark" aria-labelledby="story-title">
+        <div class="band__container band__container--narrow">
+          <p class="hero__brand hero__brand--on-dark">Sweet Bean</p>
+          <h2 class="story-heading" id="story-title">Our story</h2>
+          <p class="band__lede band__lede--on-dark">
+            An independent Greek coffee shop and bakery on Ashfield Parade, from the
+            same family as
+            <a class="story-link" href="https://sweetlifepatisserie.co.uk/">Sweet Life</a>
+            in Palmers Green. Specialty coffee — Greek coffee and freddo alongside the
+            usual round — and a counter of pastries and savouries, a few minutes from
+            Southgate station.
+          </p>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery" aria-labelledby="gallery-heading">
+        <div class="section__container">
+          <h2 id="gallery-heading" class="section-heading">Gallery</h2>
+          <p class="section__body gallery__intro">
+            The counter, the bar, and the parade — Sweet Bean in Southgate.
+          </p>
+          <ul class="gallery__grid">
+            <li class="gallery__item">
+              <img
+                src="assets/exterior.jpg"
+                alt="Sweet Bean shop front on Ashfield Parade at dusk"
+                width="900"
+                height="1600"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="assets/interior.jpg"
+                alt="The Sweet Bean counter, pastry cases and drinks boards"
+                width="1200"
+                height="1600"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="assets/croissant.jpg"
+                alt="Ham, cheese and salad croissant in the display"
+                width="1290"
+                height="968"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="assets/sandwiches.jpg"
+                alt="Croissant sandwiches and filled rolls in the chilled counter"
+                width="1292"
+                height="968"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="assets/pastries.jpg"
+                alt="Cookies, mince pies, croissants, a cinnamon bun, muffins and cupcakes"
+                width="1200"
+                height="1600"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="assets/bakes.jpg"
+                alt="Muffins, croissants, cookies and a loaf cake on white trays"
+                width="979"
+                height="1600"
+                loading="lazy"
+              />
+            </li>
+            <li class="gallery__item">
+              <img
+                src="assets/menu.jpg"
+                alt="Sweet Bean tea, hot and cold drinks boards above the Illy grinders"
+                width="1200"
+                height="1600"
+                loading="lazy"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="map-section section" id="visit" aria-labelledby="map-heading">
+        <div class="section__container">
+          <h2 id="map-heading" class="section-heading">Find us</h2>
+          <p class="section__body map-section__intro">
+            4 Ashfield Parade, Southgate, London N14 5EJ
+          </p>
+          <p class="map-section__hours">Open 5am – 7pm · 7 days a week</p>
+          <p class="map-section__phone">
+            <a href="tel:+442038236313">020 3823 6313</a>
+          </p>
+          <a
+            class="map-section__link"
+            href="https://www.google.com/maps/dir/?api=1&amp;destination=Sweet+Bean,+4+Ashfield+Parade,+Southgate,+London+N14+5EJ"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Get directions</a
+          >
+          <div class="map-section__frame">
+            <iframe
+              title="Map of Sweet Bean, 4 Ashfield Parade, Southgate"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19812.72711906091!2d-0.10613154999999999!3d51.63070295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876198b50919dfd%3A0x7f955528e3c4b3fc!2sSweet%20Bean!5e0!3m2!1sen!2suk!4v1796236332664!5m2!1sen!2suk"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="section__container site-footer__main">
+        <div class="site-footer__brand-block">
+          <a class="site-footer__logo-link" href="#top" aria-label="Sweet Bean — home">
+            <img
+              class="site-footer__logo"
+              src="sweetbean02-wht.png"
+              width="146"
+              height="78"
+              alt=""
+              decoding="async"
+            />
+          </a>
+          <h2 class="site-footer__heading">Sweet Bean</h2>
+          <p class="site-footer__text">
+            Greek coffee &amp; bakery in Southgate, North London.
+          </p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#intro">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#welcome">Visit</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#visit">Find us</a>
+        </nav>
+        <div class="site-footer__contact-block">
+          <h2 class="site-footer__heading">Visit</h2>
+          <p class="site-footer__text">
+            <a href="tel:+442038236313">020 3823 6313</a>
+          </p>
+          <p class="site-footer__text">Open 5am – 7pm, seven days</p>
+          <p class="site-footer__text site-footer__address">
+            4 Ashfield Parade<br />
+            Southgate, London N14 5EJ
+          </p>
+          <p class="site-footer__sister">
+            Also from our family:
+            <a href="https://sweetlifepatisserie.co.uk/">Sweet Life, Palmers Green</a>
+          </p>
+        </div>
+      </div>
+      <div class="section__container site-footer__bottom">
+        <p class="site-footer__copy">
+          &copy; <span id="footer-year">2026</span> Sweet Bean. All rights reserved.
+        </p>
+        <p class="site-footer__credit">
+          A product of
+          <a href="https://paradigmstudio.net/" target="_blank" rel="noopener noreferrer"
+            >Paradigm Digital Studio</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/reveal.js" defer></script>
+    <script src="js/nav.js" defer></script>
   </body>
 </html>
