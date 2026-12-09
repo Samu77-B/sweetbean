@@ -625,6 +625,10 @@ body.site-nav-open {
   }
 }
 
+.split-head__item--wide {
+  grid-column: 1 / -1;
+}
+
 .split-head__item {
   margin: 0;
   font-family: var(--font-display);
